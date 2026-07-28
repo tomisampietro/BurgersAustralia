@@ -69,14 +69,32 @@ BURGERS: Dict[str, List[str]] = {
 
 # --- FRIES ---
 FRIES: Dict[str, List[str]] = {
+    "Vegan Loaded Fries": [
+        "bowl",
+        "fries",
+        "chilli beans",
+        "vegan sour cream",
+        "avocado",
+        "corn",
+        "onion",
+    ],
     "Chipotle Loaded Fries": [
-        "slow cooked beef",
+        "bowl",
+        "fries",
         "mozzarella",
+        "slow cooked beef",
         "smokey BBQ sauce",
         "chipotle mayonnaise",
         "sriracha",
-    ]
+    ],
+    "Cheese & Gravy Fries": [
+        "bowl",
+        "fries",
+        "cheese",
+        "gravy",
+    ],
 }
+
 
 DATASETS: Dict[str, Dict[str, List[str]]] = {
     "Burgers": BURGERS,
