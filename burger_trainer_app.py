@@ -90,7 +90,7 @@ FRIES: Dict[str, List[str]] = {
     "Cheese & Gravy Fries": [
         "bowl",
         "fries",
-        "cheese",
+        "mozzarella",
         "gravy",
     ],
 }
